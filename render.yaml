@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: sirigu-sisters
+    runtime: static
+    buildCommand: mkdir -p _site && cp -r index.html about.html artisans.html founder.html gallery.html shop.html css js images _site
+    staticPublishPath: _site
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
