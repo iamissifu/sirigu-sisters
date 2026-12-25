@@ -1,5 +1,5 @@
 const WA = "233597250075";
-const EMAIL = "smartsitra2@gmail.com";
+const EMAIL = "sirigu.sister@gmail.com";
 
 const navToggle = document.querySelector(".nav-toggle");
 const nav = document.querySelector(".site-nav");
